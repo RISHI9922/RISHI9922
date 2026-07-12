@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **JQUERY || REACT || VUE.JS || NODE || MONGO DB**
 
-- 👨‍💻 All of my projects are available at [https://github.com/RISHI9922/URDU-PLAGIRISM-CHECKER-](https://github.com/RISHI9922/URDU-PLAGIRISM-CHECKER-)
+- 👨‍💻 All of my projects are available at 
 
 - 💬 Ask me about **python , css , html , javascript ,mySQL , Php**
 
