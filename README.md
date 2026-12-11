@@ -16,8 +16,10 @@
   <a href="mailto:rishibarua6345@gmail.com">
     <img src="https://img.shields.io/badge/Email-rishibarua6345%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- TODO: Replace YOUR_LINKEDIN_HANDLE with your actual LinkedIn profile slug -->
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank">
+  <a href="https://rishi9922.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-rishi9922.github.io-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/rishbarua1999/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -105,16 +107,16 @@
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rishi9922&show_icons=true&theme=tokyonight&hide_border=true" alt="Rishi's GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishi9922&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RISHI9922&theme=tokyonight" alt="Rishi's GitHub Stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RISHI9922&theme=tokyonight" alt="Top Languages" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RISHI9922&theme=tokyonight" alt="GitHub Profile Activity Details" width="100%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishi9922&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rishi9922&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 <!-- Animated Footer Banner -->
